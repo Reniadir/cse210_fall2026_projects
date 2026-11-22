@@ -1,0 +1,4 @@
+242
+asdf#asdf#44#True#SimpleGoal
+asdff#asdff#44#False#EternalGoal#2
+asdfff#asdfff#55#False#CheckListGoal#2#3#400

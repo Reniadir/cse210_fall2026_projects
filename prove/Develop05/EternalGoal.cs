@@ -33,6 +33,6 @@ public class EternalGoal : BaseGoal
 
     public override string GetFileSystemString()
     {
-        return $"{GetGoalName}#{GetGoalDesc}#{GetGoalPoints}#{GetGoalPoints}#{IsComplete}#{_numberOfCompletions}";
+        return $"{GetGoalName()}#{GetGoalDesc()}#{GetGoalPoints()}#{IsComplete()}#{GetGoalType()}#{_numberOfCompletions}";
     }
 }

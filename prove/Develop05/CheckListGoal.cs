@@ -69,6 +69,6 @@ public class CheckListGoal : BaseGoal
 
     public override string GetFileSystemString()
     {
-        return $"{GetGoalName}#{GetGoalDesc}#{GetGoalPoints}#{IsComplete()}#{GetGoalType}#{_numberOfCompletions}#{_maxGoals}#{_bonusPoints}";
+        return $"{GetGoalName()}#{GetGoalDesc()}#{GetGoalPoints()}#{IsComplete()}#{GetGoalType()}#{_numberOfCompletions}#{_maxGoals}#{_bonusPoints}";
     }
 }
