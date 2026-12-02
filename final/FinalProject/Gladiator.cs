@@ -1,4 +1,3 @@
-
 abstract class Gladiator
 {
     int _HP;
@@ -8,7 +7,7 @@ abstract class Gladiator
     string _desc;
     bool _yourTurn;
 
-    Gladiator(int hp, int ac, int attack, int save, string desc)
+    public Gladiator(int hp, int ac, int attack, int save, string desc)
     {
         _HP = hp;
         _AC = ac;
@@ -17,7 +16,7 @@ abstract class Gladiator
         _desc = desc;
         _yourTurn = true;
     }
-    Gladiator()
+    public Gladiator()
     {
         _HP = 10;
         _AC = 10;
@@ -51,6 +50,6 @@ abstract class Gladiator
             _yourTurn = true;
         }
     }
-    public abstract void defend();
+    public abstract void Defend();
     public abstract void Attack();
 }
