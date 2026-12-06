@@ -11,6 +11,18 @@ abstract class Enemy
         _save = save;
         _attackPrepMod = false;
     }
+    public int GetHP()
+    {
+        return _HP;
+    }
+    public int GetAC()
+    {
+        return _AC;
+    }
+    public int GetSave()
+    {
+        return _save;
+    }
     public void Prepare()
     {
         _attackPrepMod = true;
