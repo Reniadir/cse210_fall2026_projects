@@ -1,8 +1,8 @@
-class menu 
+class Menu
 {
     public int DisplayMenu()
     {
-        input = int.Parse(Console.Readline("Would you like to play 1 = yes 2 = no."));
+        int input = int.Parse(Console.ReadLine("Would you like to play 1 = yes 2 = no."));
         return input;
     }
     public int GladiatorMenu()
