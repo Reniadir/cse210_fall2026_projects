@@ -112,9 +112,15 @@ class Arena
     public void Countdown(int count)
     {
         Console.CursorVisible = false;
-        for (int i=count; i>=1; i--)
+        Console.WriteLine();
+        string spinnerAnimation = ".oO080Oo.";
+        int index = 0;
+        DateTime endTime = DateTime.Now.AddSeconds(count);
+        while (DateTime.Now < endTime)
         {
-            Thread.Sleep(1000);
+            Console.Write($"{spinnerAnimation[index++ % spinnerAnimation.Length]}");
+            Console.Write("\b");
+            Thread.Sleep(300);
         }
         Console.CursorVisible = true;
     }
