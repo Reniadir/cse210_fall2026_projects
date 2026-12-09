@@ -2,7 +2,7 @@ class Retiarius : Gladiator
 {
     private int _netDC;
     Dice d20 = new Dice(20);
-    Dice d8 = new Dice(20);
+    Dice d8 = new Dice(8);
     public Retiarius(int hp, int ac, int attackMod, int saveMod, string desc, int netDC)
     : base (hp, ac, attackMod, saveMod, desc)
     {
