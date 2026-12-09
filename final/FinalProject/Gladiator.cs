@@ -13,6 +13,7 @@ abstract class Gladiator
     public int SaveMod => _saveMod;
     public string Desc => _desc; 
     public bool Yourturn => _yourTurn;
+    
     public Gladiator(int hp, int ac, int attack, int save, string desc)
     {
         _HP = hp;

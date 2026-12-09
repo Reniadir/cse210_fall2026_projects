@@ -54,7 +54,6 @@ class Arena
                 if      (action == 1)
                 {
                     currentChamp.Attack(currentEnemy);
-                    currentChamp.NextTurn();
                 }
                 else if (action == 2)  
                 {
