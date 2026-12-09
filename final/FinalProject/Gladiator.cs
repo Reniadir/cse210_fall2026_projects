@@ -7,6 +7,12 @@ abstract class Gladiator
     string _desc;
     bool _yourTurn;
 
+    public int HP => _HP;
+    public int AC => _AC;
+    public int AttackMod => _attackMod;
+    public int SaveMod => _saveMod;
+    public string Desc => _desc; 
+    public bool Yourturn => _yourTurn;
     public Gladiator(int hp, int ac, int attack, int save, string desc)
     {
         _HP = hp;
@@ -50,6 +56,19 @@ abstract class Gladiator
             _yourTurn = true;
         }
     }
+    public void Die()
+    {
+        _HP = 0;
+    }
+    public void TakeDamage(int damage)
+    {
+        _HP -= damage;
+    }
+    public void Reset()
+    {
+        _HP = 20;
+    }
     public abstract void Defend();
-    public abstract void Attack();
+    public abstract void Attack(Enemy e);
+    public abstract void GainUpperHand(Enemy e);
 }

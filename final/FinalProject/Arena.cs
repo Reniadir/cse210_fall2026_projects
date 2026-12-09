@@ -1,23 +1,123 @@
+using System.Globalization;
+using System.Transactions;
+
 class Arena
 {
-    private List<Gladiator> Gladiators;
-    private List<Enemy> Enemies;
-    private Menu myMenu;
+    private List<Gladiator> Gladiators = new List<Gladiator>();
+    private List<Enemy> Enemies = new List<Enemy>();
+    private Menu myMenu = new Menu();
+    private Gladiator currentChamp;
+    private Enemy currentEnemy;
 
-    Arena()
+    public Arena()
     {
-        Retiarius myRetiarius = new Retiarius(20, 13, 5, 5, "", 4);
+        Retiarius myRetiarius = new Retiarius(20, 13, 5, 5, "", 15);
         Gladiators.Add(myRetiarius);
+        Tiger myTiger = new Tiger(20, 10, 3);
+        Enemies.Add(myTiger);
+    }
+    public void ResetALL()
+    {
+        foreach (Gladiator g in Gladiators)
+        {
+            g.Reset();
+        }
+        foreach (Enemy e in Enemies)
+        {
+            e.Reset();
+        }   
     }
     public void FightBattle()
     {
-        int input = myMenu.GladiatorMenu();
-        //Finish
-
+        Random rnd = new Random();
+        int chooseChamp = myMenu.GladiatorMenu();
+        currentChamp = Gladiators[chooseChamp];
+        Console.Clear();
+        int chooseEnemy = myMenu.EnemyMenu();
+        currentEnemy = Enemies[chooseEnemy];
+        Console.Clear();
+        while (currentChamp.HP > 0 && currentEnemy.HP > 0)
+        {
+            if (currentEnemy.HP <= 0 )
+            {
+                break;
+            }
+            if (currentChamp.HP <= 0 )
+            {
+                break;
+            }
+            if (currentChamp.Yourturn)
+            {
+                Console.WriteLine($"{currentChamp.GetType()} HP: {currentChamp.HP} || {currentEnemy.GetType()} HP: {currentEnemy.HP}");
+                int action = myMenu.AttackMenu();
+                Console.Clear();
+                if      (action == 1)
+                {
+                    currentChamp.Attack(currentEnemy);
+                    currentChamp.NextTurn();
+                }
+                else if (action == 2)  
+                {
+                    currentChamp.SkipEnemy("You deftly dodge out of the way of the next attack.");
+                }
+                else if (action == 3)
+                {
+                    currentChamp.GainUpperHand(currentEnemy);
+                }
+                else if (action == 4)
+                {
+                    currentChamp.TakeDamage(100);
+                    break;
+                }
+                else
+                {
+                    Console.WriteLine("Invalid Input: You lost your turn.");
+                }
+                Countdown(5);
+                Console.Clear();
+            }
+            else
+            {
+                Console.Clear();
+                Console.WriteLine("Your Enemy makes its move!");
+                int enemyAction = rnd.Next(1, 3);
+                if      (enemyAction == 1 && currentEnemy.AttackPrepMod)
+                {
+                    currentEnemy.Attack(currentChamp);
+                    currentEnemy.resetPrepare();
+                }
+                else if (enemyAction == 1 && currentEnemy.AttackPrepMod == false) 
+                {
+                    currentEnemy.Prepare();
+                }
+                else if (enemyAction == 2)
+                {
+                    currentEnemy.Attack(currentChamp);
+                }
+                currentChamp.NextTurn();
+                Countdown(5);
+                Console.Clear();
+            }
+        }
+        if (currentChamp.HP <= 0)
+        {
+            Console.WriteLine("YOu died! Welcome to the next life!");
+        }
+        else if (currentEnemy.HP <= 0)
+        {
+            Console.WriteLine("You Won! The Glory is yours!");
+        }
+        Countdown(5);
+        
     }
-    public void CountDown()
+    public void Countdown(int count)
     {
-        //Finish
+        Console.CursorVisible = false;
+        for (int i=count; i>=1; i--)
+        {
+            Thread.Sleep(1000);
+        }
+        Console.CursorVisible = true;
     }
 
 }

@@ -1,16 +1,34 @@
 using System;
+using System.ComponentModel;
 
 class Program
 {
     static void Main(string[] args)
     {
+        Console.Clear();
         Menu myMenu = new Menu();
-        Console.WriteLine("Welcoem to the Arena simulator!");
+        Arena colosseum = new Arena();
+        Console.WriteLine("Welcome to the Colosseum!");
         int input = 0;
         while (input != 2)
         {
             input = myMenu.DisplayMenu();
+            Console.Clear();
+            if (input == 1)
+            {
+                colosseum.FightBattle();
+            }
+            else if (input == 2)
+            {
+                break;
+            }
+            else
+            {
+                Console.WriteLine("Please Enter  valid input.");
+            }
+            Console.Clear();
         }
+        Console.WriteLine("Thanks for Playing. Next time you wont escape the Colosseum alive...");
 
         
     }
