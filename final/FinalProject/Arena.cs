@@ -100,7 +100,7 @@ class Arena
         }
         if (currentChamp.HP <= 0)
         {
-            Console.WriteLine("YOu died! Welcome to the next life!");
+            Console.WriteLine("You died! Welcome to the next life!");
         }
         else if (currentEnemy.HP <= 0)
         {

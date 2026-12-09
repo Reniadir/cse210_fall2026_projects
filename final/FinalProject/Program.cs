@@ -8,7 +8,7 @@ class Program
         Console.Clear();
         Menu myMenu = new Menu();
         Arena colosseum = new Arena();
-        Console.WriteLine("Welcome to the Colosseum!");
+        Console.WriteLine("Welcome to the Gladiator Battle Simulator!");
         int input = 0;
         while (input != 2)
         {

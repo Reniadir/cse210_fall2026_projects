@@ -16,12 +16,12 @@ class Tiger : Enemy
         if (attackRoll == 20)
         {
             damage += damage;
-            Console.WriteLine($"The tiger critically hit! It deals: {damage}");
+            Console.WriteLine($"The tiger critically hit! It deals: {damage} damage");
             g.TakeDamage(damage);
         }
         else if (attackRoll >= g.AC)
         {
-            Console.WriteLine($"The tiger hit! It deals: {damage}");
+            Console.WriteLine($"The tiger hit! It deals: {damage} damage");
             g.TakeDamage(damage);
         }
         else

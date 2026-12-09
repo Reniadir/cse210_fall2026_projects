@@ -40,12 +40,12 @@ class Retiarius : Gladiator
         if (attackRoll == 20)
         {
             damage += damage;
-            Console.WriteLine($"You critically hit! It deals: {damage}");
+            Console.WriteLine($"You critically hit! It deals: {damage} damage");
             e.TakeDamage(damage);
         }
         else if (attackRoll >= e.AC)
         {
-            Console.WriteLine($"You hit! It deals: {damage}");
+            Console.WriteLine($"You hit! It deals: {damage} damage");
             e.TakeDamage(damage);
         }
         else
