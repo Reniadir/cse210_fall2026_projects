@@ -15,6 +15,7 @@ class Retiarius : Gladiator
         if (save >= _netDC)
         {
             Console.WriteLine($"The {e.GetType()} managed to avoid your net");
+            NextTurn();
         }
         else if (save < _netDC)
         {
@@ -33,7 +34,7 @@ class Retiarius : Gladiator
     }
     public override void Attack(Enemy e)
     {
-        Console.WriteLine("You prepare you trident to strike!");
+        Console.WriteLine("You prepare your trident to strike!");
         int attackRoll = d20.Roll() +5;
         int damage = d8.Roll() +2;
         if (attackRoll == 20)
@@ -51,5 +52,6 @@ class Retiarius : Gladiator
         {
             Console.WriteLine("You Miss!");
         }
+        NextTurn();
     }
 }
