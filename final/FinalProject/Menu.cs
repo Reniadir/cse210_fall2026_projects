@@ -2,7 +2,7 @@ class Menu
 {
     public int DisplayMenu()
     {
-        Console.WriteLine("Would you like to play");
+        Console.WriteLine("Do you Enter?");
         Console.WriteLine("1. Yes");
         Console.WriteLine("2. No");
         int input = int.Parse(Console.ReadLine());
@@ -10,14 +10,14 @@ class Menu
     }
     public int GladiatorMenu()
     {
-        Console.WriteLine("Choose your Champion!");
+        Console.WriteLine("Who are you?");
         Console.WriteLine("1. Retiarius");
         int input = int.Parse(Console.ReadLine()) -1;
         return input;
     }
     public int EnemyMenu()
     {
-        Console.WriteLine("Choose your Opponent!");
+        Console.WriteLine("Who are you fighting?");
         Console.WriteLine("1. Tiger");
         int input = int.Parse(Console.ReadLine()) -1;
         return input;

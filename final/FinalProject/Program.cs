@@ -12,6 +12,7 @@ class Program
         int input = 0;
         while (input != 2)
         {
+            Console.WriteLine("You find yourself at the entrance of the Colloseum.");
             input = myMenu.DisplayMenu();
             Console.Clear();
             if (input == 1)
