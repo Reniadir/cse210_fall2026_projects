@@ -29,7 +29,5 @@ class Program
             Console.Clear();
         }
         Console.WriteLine("Thanks for Playing. Next time you wont escape the Colosseum alive...");
-
-        
     }
 }
