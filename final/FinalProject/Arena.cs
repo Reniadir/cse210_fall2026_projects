@@ -11,9 +11,9 @@ class Arena
 
     public Arena()
     {
-        Retiarius myRetiarius = new Retiarius(20, 13, 5, 5, "", 15);
+        Retiarius myRetiarius = new Retiarius(30, 13, 5, 5, "", 15);
         Gladiators.Add(myRetiarius);
-        Tiger myTiger = new Tiger(20, 10, 3);
+        Tiger myTiger = new Tiger(30, 10, 3);
         Enemies.Add(myTiger);
     }
     public void ResetALL()

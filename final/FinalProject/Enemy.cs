@@ -30,7 +30,7 @@ abstract class Enemy
     }
     public void Reset()
     {
-        _HP = 20;
+        _HP = 30;
     }
     public abstract void Attack(Gladiator g);
 }

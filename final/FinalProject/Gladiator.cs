@@ -66,7 +66,7 @@ abstract class Gladiator
     }
     public void Reset()
     {
-        _HP = 20;
+        _HP = 30;
     }
     public abstract void Defend();
     public abstract void Attack(Enemy e);
