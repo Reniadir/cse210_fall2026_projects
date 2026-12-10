@@ -28,6 +28,7 @@ class Program
                 Console.WriteLine("Please Enter  valid input.");
             }
             Console.Clear();
+            colosseum.ResetALL();
         }
         Console.WriteLine("Thanks for Playing. Next time you wont escape the Colosseum alive...");
     }
