@@ -30,6 +30,6 @@ class Program
             Console.Clear();
             colosseum.ResetALL();
         }
-        Console.WriteLine("Thanks for Playing. Next time you wont escape the Colosseum alive...");
+        Console.WriteLine("Thanks for Playing. Next time you wont escape the Colosseum...");
     }
 }
