@@ -11,10 +11,12 @@ class Arena
 
     public Arena()
     {
-        Retiarius myRetiarius = new Retiarius(30, 13, 5, 5, "", 15);
+        Retiarius myRetiarius = new Retiarius(30, 13, 5, 5, "Fast, unarmored fighter using a net, trident, and dagger.", 15);
         Gladiators.Add(myRetiarius);
         Tiger myTiger = new Tiger(30, 10, 3);
         Enemies.Add(myTiger);
+        Thraex myThraex = new Thraex(30, 16, 5, 5, "Small shield and curved sword made to hook around defenses.", 12);
+        Gladiators.Add(myThraex);
     }
     public void ResetALL()
     {
@@ -30,6 +32,10 @@ class Arena
     public void FightBattle()
     {
         Random rnd = new Random();
+        foreach (Gladiator g in Gladiators)
+        {
+            Console.WriteLine($"{g.GetType()}: {g.Desc}");
+        }
         int chooseChamp = myMenu.GladiatorMenu();
         currentChamp = Gladiators[chooseChamp];
         Console.Clear();
