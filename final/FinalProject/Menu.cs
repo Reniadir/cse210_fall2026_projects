@@ -14,6 +14,7 @@ class Menu
         Console.WriteLine("1. Retiarius");
         Console.WriteLine("2. Thraex");
         Console.WriteLine("3. Secutor");
+        Console.WriteLine("4. Hoplomachus");
         int input = int.Parse(Console.ReadLine()) -1;
         return input;
     }

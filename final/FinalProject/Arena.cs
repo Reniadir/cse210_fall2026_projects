@@ -9,14 +9,16 @@ class Arena
     private Gladiator currentChamp;
     private Enemy currentEnemy;
 
-    public Arena()
+    public Arena() // (int hp, int ac, int attackMod, int saveMod, string desc, int netDC)
     {
         Retiarius myRetiarius = new Retiarius(30, 12, 5, 5, "Fast, unarmored fighter using a net, trident, and dagger.", 15);
         Gladiators.Add(myRetiarius);
-        Thraex myThraex = new Thraex(30, 14, 5, 5, "Small shield and curved sword made to hook around defenses.", 10);
+        Thraex myThraex = new Thraex(30, 14, 7, 5, "Small shield and curved sword made to hook around defenses.", 10);
         Gladiators.Add(myThraex);
         Secutor mySecutor = new Secutor(30, 16, 5, 5, "Smooth, rounded helmet, with a heavy shield and sword.", 12);
         Gladiators.Add(mySecutor);
+        Hoplomachus myHoplomachus = new Hoplomachus(30, 14, 4, 5, "Greek-style fighter using a spear, dagger, and small round shield.", 12);
+        Gladiators.Add(myHoplomachus);
 
         Tiger myTiger = new Tiger(30, 10, 3);
         Enemies.Add(myTiger);
