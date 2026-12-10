@@ -35,7 +35,7 @@ class Retiarius : Gladiator
     public override void Attack(Enemy e)
     {
         Console.WriteLine("You prepare your trident to strike!");
-        int attackRoll = d20.Roll() +5;
+        int attackRoll = d20.Roll() + AttackMod;
         int damage = d8.Roll() +2;
         if (attackRoll == 20)
         {

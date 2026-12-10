@@ -36,7 +36,7 @@ class Thraex : Gladiator //Small shield and curved sword made to hook around def
     public override void Attack(Enemy e)
     {
         Console.WriteLine("You prepare your curved sword to strike!");
-        int attackRoll = d20.Roll() +7;
+        int attackRoll = d20.Roll() + AttackMod;
         int damage = d6.Roll() +2;
         if (attackRoll == 20)
         {
