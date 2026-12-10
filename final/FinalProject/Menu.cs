@@ -13,6 +13,7 @@ class Menu
         Console.WriteLine("Who are you?");
         Console.WriteLine("1. Retiarius");
         Console.WriteLine("2. Thraex");
+        Console.WriteLine("3. Secutor");
         int input = int.Parse(Console.ReadLine()) -1;
         return input;
     }
