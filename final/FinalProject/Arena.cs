@@ -19,7 +19,9 @@ class Arena
         Gladiators.Add(mySecutor);
         Hoplomachus myHoplomachus = new Hoplomachus(30, 14, 4, 5, "Greek-style fighter using a spear, dagger, and small round shield.", 12);
         Gladiators.Add(myHoplomachus);
-
+        Provocator myProvocator = new Provocator(30,18, 5, 5, "Standard Roman soldier gear—breastplate, medium shield, and short sword.", 12);
+        Gladiators.Add(myProvocator);
+        
         Tiger myTiger = new Tiger(30, 10, 3);
         Enemies.Add(myTiger);
     }
