@@ -19,10 +19,12 @@ class Arena
         Gladiators.Add(mySecutor);
         Hoplomachus myHoplomachus = new Hoplomachus(30, 14, 4, 5, "Greek-style fighter using a spear, dagger, and small round shield.", 12);
         Gladiators.Add(myHoplomachus);
-        Provocator myProvocator = new Provocator(30,18, 5, 5, "Standard Roman soldier gear—breastplate, medium shield, and short sword.", 12);
+        Provocator myProvocator = new Provocator(30, 18, 5, 5, "Standard Roman soldier gear—breastplate, medium shield, and short sword.", 12);
         Gladiators.Add(myProvocator);
         Dimachaerus myDimachaerus = new Dimachaerus(30, 12, 5, 5, "Dual-wielder fighting with two daggers and no shield.", 10);
         Gladiators.Add(myDimachaerus);
+        Gladiatrix  myGladiatrix = new Gladiatrix(30, 13, 7, 5, "Female fighter with a shield and short sword.", 14);
+        Gladiators.Add(myGladiatrix);
 
         Tiger myTiger = new Tiger(30, 10, 3);
         Enemies.Add(myTiger);
