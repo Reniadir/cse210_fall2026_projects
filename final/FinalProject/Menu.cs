@@ -27,6 +27,7 @@ class Menu
         Console.WriteLine("1. Tiger");
         Console.WriteLine("2. Bear");
         Console.WriteLine("3. Gladiator");
+        Console.WriteLine("4. Rhino");
         int input = int.Parse(Console.ReadLine()) -1;
         return input;
     }
