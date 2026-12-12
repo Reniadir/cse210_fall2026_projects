@@ -53,6 +53,10 @@ class Arena
         {
             Console.WriteLine($"{g.GetType()}: {g.Desc}");
         }
+        Console.WriteLine("\nPress any key to choose your gladiator...");
+        Console.ReadKey(true);
+        Console.Clear();
+
         int chooseChamp = myMenu.GladiatorMenu();
         currentChamp = Gladiators[chooseChamp];
         Console.Clear();
