@@ -11,7 +11,7 @@ class Rhino : Enemy
             mod = 5;
         }
         Console.WriteLine("The rhino steps back and prepares to charge!");
-        int attackRoll = d20.Roll() +2 +mod;
+        int attackRoll = d20.Roll() +4 +mod;
         int damage = d12.Roll() +2;
         if (attackRoll == 20 || attackRoll == 19)
         {
@@ -24,8 +24,11 @@ class Rhino : Enemy
         {
             Console.WriteLine($"The rhino hit knocking you into the air and dealing: {damage} damage");
             g.TakeDamage(damage);
-            Console.WriteLine("While you Get back to your feet the Rhino gets another move.");
-            g.NextTurn();
+            if (g.HP > 0)
+            {
+                Console.WriteLine("While you Get back to your feet the Rhino gets another move.");
+                g.NextTurn();
+            }
         }
         else
         {
