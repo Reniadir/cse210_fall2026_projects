@@ -30,6 +30,9 @@ class Arena
         Enemies.Add(myTiger);
         Bear myBear = new Bear(30, 10, 4);
         Enemies.Add(myBear);
+        GladiatorEnemy myGladiator = new GladiatorEnemy(30, 14, 5);
+        Enemies.Add(myGladiator);
+        
     }
     public void ResetALL()
     {
