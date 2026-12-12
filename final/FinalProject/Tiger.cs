@@ -2,7 +2,7 @@ class Tiger : Enemy
 {
     public Tiger(int hp, int ac, int save) : base (hp, ac, save){}
     Dice d20 = new Dice(20);
-    Dice d6 = new Dice(6);
+    Dice d12 = new Dice(12);
     public override void Attack(Gladiator g)
     {
         int mod = 0;
@@ -12,7 +12,7 @@ class Tiger : Enemy
         }
         Console.WriteLine("The tiger retreats to its hind legs and pounces!");
         int attackRoll = d20.Roll() +2 +mod;
-        int damage = d6.Roll() +2;
+        int damage = d12.Roll() +2;
         if (attackRoll == 20)
         {
             damage += damage;
