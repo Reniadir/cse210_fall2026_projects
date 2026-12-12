@@ -25,6 +25,7 @@ class Menu
     {
         Console.WriteLine("Who are you fighting?");
         Console.WriteLine("1. Tiger");
+        Console.WriteLine("2. Bear");
         int input = int.Parse(Console.ReadLine()) -1;
         return input;
     }

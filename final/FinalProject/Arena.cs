@@ -28,6 +28,8 @@ class Arena
 
         Tiger myTiger = new Tiger(30, 10, 3);
         Enemies.Add(myTiger);
+        Bear myBear = new Bear(30, 10, 4);
+        Enemies.Add(myBear);
     }
     public void ResetALL()
     {
